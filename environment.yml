@@ -1,7 +1,31 @@
 name: example-environment
+
 channels:
   - conda-forge
+
 dependencies:
-  - pyccl
+  - python=3.12
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - pyyaml
   - matplotlib
+  - seaborn
+  - cmasher
   - cython
+  - jupyterlab
+  - ipykernel
+  - nbconvert
+  - pip:
+      - pyccl
+      - pybinny>=2.6.0
+      - camb
+      - classy
+      - baccoemu
+      - pyspk>=2.0.1
+      - fast-pt
+      - velocileptors
+      - emcee
+      - sacc
+      - wigner
